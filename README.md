@@ -100,7 +100,7 @@ flowchart LR
 | **`HMI/`** | Estación base web `HMI/rover_mct/` basada en NASA OpenMCT, Express 5, WebSocket, broker MQTT Aedes y script de diagnóstico `check_net.sh`. | [`HMI/README.md`](HMI/README.md) |
 | **`Wifi/`** | Receptor MQTT Python (`receiver.py`), visualizador Pygame (`map.py`), interfaz PyQt5 (`HMI/HMI.py`) y calibración HSV (`calibracion.py`). | [`Wifi/README.md`](Wifi/README.md) |
 | **`Mapa 2D/`** | Herramienta directa USB-a-PC de odometría diferencial (`odo_no_rasp.py`) y graficación 2D (`mapeo_trayectoria.py`). | [`Mapa 2D/README.md`](Mapa%202D/README.md) |
-| **`CV_SUMMARY.md`** | Resumen ejecutivo de portafolio e ingeniería con stack real, retos resueltos y bullets bilingües (ES/EN) para currículum. | [`CV_SUMMARY.md`](CV_SUMMARY.md) |
+| **`CV_SUMMARY.md`** | Resumen ejecutivo de portafolio e ingeniería con stack real y retos resueltos. | [`CV_SUMMARY.md`](CV_SUMMARY.md) |
 | **`requirements.txt`** | Lista de 70 paquetes Python exportada del entorno de trabajo (`pyserial==3.5`, `numpy==2.4.6`, `matplotlib==3.10.8`, `scipy==1.16.2`, `PyQt6==6.11.0`, etc.). | [`requirements.txt`](requirements.txt) |
 | **`requerimientos_tecnicos_motores.m`** | Script MATLAB de dimensionamiento mecánico/eléctrico de tracción para el chasis rocker-bogie 6WD. | [`requerimientos_tecnicos_motores.m`](requerimientos_tecnicos_motores.m) |
 
